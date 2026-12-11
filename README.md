@@ -46,7 +46,7 @@ make build/v86_all.js
 You need `bash`, `curl` and `awk`.
 
 ```sh
-./build.sh
+bash build.sh
 ```
 
 Test it locally:
@@ -61,7 +61,7 @@ Then open http://localhost:8000/?profile=freedos
 
 Static host, for example Render:
 
-- Build command: `./build.sh`
+- Build command: `bash build.sh`
 - Publish directory: `public`
 
 Cloudflare Workers:
@@ -73,7 +73,7 @@ Cloudflare Workers:
 
 1. Add the image file name to `images.txt`.
 2. Add the profile id to `profiles.txt`.
-3. Run `./build.sh` again.
+3. Run `bash build.sh` again.
 
 ## License
 
